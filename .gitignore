@@ -1,2 +1,36 @@
 # ignore all build folders
 /_build*/
+
+*.annot
+*.cmo
+*.cma
+*.cmi
+*.a
+*.o
+*.cmx
+*.cmxs
+*.cmxa
+
+# ocamlbuild working directory
+_build/
+www/
+_www/
+
+# ocamlbuild targets
+*.byte
+*.native
+*.exe
+
+# Merlin configuring file for Vim and Emacs
+.merlin
+
+# Dune generated files
+*.install
+
+# Local OPAM switch
+_opam/
+
+# Krita and emacs temp files
+*~
+# Do not upload the cache
+cache

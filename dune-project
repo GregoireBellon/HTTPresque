@@ -12,5 +12,10 @@
  (name httpresque)
  (synopsis "Presque an HTTP server")
  (description "A toy project following the codecrafter HTTP server tracks.")
- (depends ocaml
-        (alcotest :with-test)))
+ (depends
+        (ocaml (>= 5.5.0))
+        (alcotest :with-test)
+        (utop :with-dev-setup)
+        (ocp-indent :with-dev-setup)
+        (ocamlformat :with-dev-setup)
+        (ocaml-lsp-server :with-dev-setup)))
