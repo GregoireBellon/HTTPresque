@@ -74,13 +74,7 @@ let rec handle_request (server : Server.server)
 
   print_endline ("read " ^ string_of_int read ^ " from client");
   let response =
-    Response.build_response
-      {
-        message = Some "OK";
-        status = Some 200;
-        body = Some "Hello";
-        reason = Some "OK";
-      }
+    Response.into_buffer (Response.make ~body:"Hello" (Status.make S200))
     |> Buffer.to_bytes
   in
   let _ = Unix.write sock response 0 (Bytes.length response) in
