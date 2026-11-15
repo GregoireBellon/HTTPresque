@@ -82,7 +82,7 @@ let rec handle_request (server : Server.server)
   print_endline ("wrote " ^ Bytes.to_string response);
   print_endline
     ("handle request in "
-    ^ string_of_float (time_start_ms -. time_end_ms)
+    ^ string_of_float (time_end_ms -. time_start_ms)
     ^ " ms");
   Unix.close sock
 
